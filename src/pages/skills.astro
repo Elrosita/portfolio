@@ -1,0 +1,79 @@
+---
+import Layouts from "../layouts/Layouts.astro";
+---
+
+<Layouts title="Skills">
+  <div
+    class="flex flex-col justify-center items-center rounded-lg min-w-full min-h-full font-serif italic bg-purple-800 hover:bg-purple-900 text-white"
+  >
+    <section class="skills-section flex flex-col justify-center items-center">
+      <h2 class="text-2xl font-bold">Habilidades</h2>
+      <p>
+        Como desarrollador junior, mis habilidades están en una fase de
+        crecimiento constante. Aquí te muestro las tecnologías con las que estoy
+        familiarizado y en las que me encuentro actualmente profundizando mis
+        conocimientos.
+      </p>
+
+      <div class="skills-container">
+        <div class="skill-item">
+          <span class="skill-name">React</span>
+          <div class="progress-bar-container">
+            <div class="progress-bar" style="width: 20%;"></div>
+            <span class="progress-text">Básico (20%)</span>
+          </div>
+        </div>
+        <div class="skill-item">
+          <span class="skill-name">Vite</span>
+          <div class="progress-bar-container">
+            <div class="progress-bar" style="width: 20%;"></div>
+            <span class="progress-text">Básico (20%)</span>
+          </div>
+        </div>
+        <div class="skill-item">
+          <span class="skill-name">Node.js</span>
+          <div class="progress-bar-container">
+            <div class="progress-bar" style="width: 20%;"></div>
+            <span class="progress-text">Básico (20%)</span>
+          </div>
+        </div>
+        <div class="skill-item">
+          <span class="skill-name">Astro</span>
+          <div class="progress-bar-container">
+            <div class="progress-bar" style="width: 20%;"></div>
+            <span class="progress-text">Básico (20%)</span>
+          </div>
+        </div>
+        <div class="skill-item">
+          <span class="skill-name">JavaScript</span>
+          <div class="progress-bar-container">
+            <div class="progress-bar" style="width: 30%;"></div>
+            <span class="progress-text">Básico (30%)</span>
+          </div>
+        </div>
+      </div>
+
+      <p class="skill-note">
+        <strong>Nota:</strong> Los porcentajes reflejan mi nivel actual de comodidad
+        y experiencia, indicando que estoy en las primeras etapas de aprendizaje
+        y consolidación de conocimientos en cada una de estas tecnologías. Estoy
+        activamente trabajando para mejorar y expandir estas habilidades.
+      </p>
+
+      <hr />
+
+      <h3 class="text-2xl font-bold">Otras Habilidades e Intereses</h3>
+      <ul class="other-skills">
+        <li><strong>Control de Versiones:</strong> Git, GitHub</li>
+        <li>
+          <strong>Conceptos:</strong> Programación Orientada a Objetos (OOP), Estructuras
+          de Datos básicas, Principios SOLID.
+        </li>
+        <li>
+          <strong>Aprendiendo:</strong> TypeScript, Bases de Datos Relacionales (SQL),
+          APIs RESTful.
+        </li>
+      </ul>
+    </section>
+  </div>
+</Layouts>
